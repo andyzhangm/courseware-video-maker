@@ -16,43 +16,92 @@
       "layout": "bullets",
       "title": "生活情境",
       "narration": "生活中有很多相反的情况：温度有零上和零下，收支有收入和支出，海拔有海平面以上和海平面以下。只用一组数，能表示清楚吗？",
-      "captions": ["生活中有很多相反的情况：", "温度有零上和零下，收支有收入和支出，", "海拔有海平面以上和海平面以下。", "只用一组数，能表示清楚吗？"],
-      "data": {"lines": ["温度：零上 / 零下", "收支：收入 / 支出", "海拔：以上 / 以下"], "question": "只用一组数，能表示清楚吗？"}
+      "captions": [
+        "生活中有很多相反的情况：",
+        "温度有零上和零下，收支有收入和支出，",
+        "海拔有海平面以上和海平面以下。",
+        "只用一组数，能表示清楚吗？"
+      ],
+      "data": {
+        "lines": ["温度：零上 / 零下", "收支：收入 / 支出", "海拔：以上 / 以下"],
+        "question": "只用一组数，能表示清楚吗？"
+      }
     },
     {
       "layout": "compare",
       "title": "规定符号",
       "narration": "为了方便表示，数学家规定了正数和负数。零上五摄氏度，记作正五摄氏度，也可以写成加五摄氏度。零下五摄氏度，记作负五摄氏度。",
       "captions": ["为了方便表示，数学家规定了正数和负数。", "零上 5℃，记作 +5℃。", "零下 5℃，记作 −5℃。"],
-      "data": {"left_title": "零上 5℃", "left_value": "+5℃", "left_note": "正方向 / 增加", "right_title": "零下 5℃", "right_value": "−5℃", "right_note": "负方向 / 减少", "question": "+ 表示正，− 表示负"}
+      "data": {
+        "left_title": "零上 5℃",
+        "left_value": "+5℃",
+        "left_note": "正方向 / 增加",
+        "right_title": "零下 5℃",
+        "right_value": "−5℃",
+        "right_note": "负方向 / 减少",
+        "question": "+ 表示正，− 表示负"
+      }
     },
     {
       "layout": "cards",
       "title": "认识 0",
       "narration": "像正三、正二点五、负四、负零点八这样，大于零的数叫正数；小于零的数叫负数。注意，零既不是正数，也不是负数。",
       "captions": ["大于 0 的数是正数。", "小于 0 的数是负数。", "0 既不是正数，也不是负数。"],
-      "data": {"items": [{"title": "正数", "value": "+3  +2.5", "note": "大于 0", "color": "positive"}, {"title": "0", "value": "", "note": "既不是正数\n也不是负数", "color": "ink"}, {"title": "负数", "value": "−4  −0.8", "note": "小于 0", "color": "negative"}], "conclusion": "0 是正数和负数的分界点"}
+      "data": {
+        "items": [
+          {"title": "正数", "value": "+3  +2.5", "note": "大于 0", "color": "positive"},
+          {"title": "0", "value": "", "note": "既不是正数\n也不是负数", "color": "ink"},
+          {"title": "负数", "value": "−4  −0.8", "note": "小于 0", "color": "negative"}
+        ],
+        "conclusion": "0 是正数和负数的分界点"
+      }
     },
     {
       "layout": "number_line",
       "title": "数轴规律",
-      "narration": "在数轴上，零右边的数都是正数，零左边的数都是负数。越向右，数越大；越向左，数越小。",
+      "narration": "在数轴上，零右边的数都是正数，零左边的数都是负数。越向右，数越大；越向左，数越小。正数和负数表示的，正是相反意义的量。",
       "captions": ["0 右边都是正数，0 左边都是负数。", "越向右，数越大；越向左，数越小。"],
-      "data": {"min": -5, "max": 5, "left_label": "0 左边：负数", "right_label": "0 右边：正数", "points": [{"value": -4, "color": "negative"}, {"value": 5, "color": "positive"}], "conclusion": "越向右，数越大；越向左，数越小"}
+      "data": {
+        "min": -5,
+        "max": 5,
+        "left_label": "0 左边：负数",
+        "right_label": "0 右边：正数",
+        "points": [
+          {"value": -4, "color": "negative"},
+          {"value": 5, "color": "positive"}
+        ],
+        "conclusion": "越向右，数越大；越向左，数越小"
+      }
     },
     {
       "layout": "quiz",
       "title": "快问快答",
-      "narration": "考考你：收入五十元记作正五十元，那么支出三十元记作什么？对了，负三十元。负三和负一，哪个更小？",
+      "narration": "考考你：收入五十元记作正五十元，那么支出三十元记作什么？对了，负三十元。负三和负一，哪个更小？先想一想，再看数轴。",
       "captions": ["收入 50 元记作 +50 元。", "支出 30 元记作什么？", "对了，−30 元。", "−3 和 −1，哪个更小？"],
-      "data": {"given": "收入 50 元 = +50 元", "question": "支出 30 元 = ？", "wrong_answer": "+30 元 ×", "answer": "−30 元", "note": "支出要用负数表示", "second_question": "−3 和 −1，谁更小？", "second_answer": "−3 在 −1 左边，所以 −3 更小", "points": [{"value": -3, "color": "negative"}, {"value": -1, "color": "positive"}]}
+      "data": {
+        "given": "收入 50 元 = +50 元",
+        "question": "支出 30 元 = ？",
+        "wrong_answer": "+30 元 ×",
+        "answer": "−30 元",
+        "note": "支出要用负数表示",
+        "second_question": "−3 和 −1，谁更小？",
+        "second_answer": "−3 在 −1 左边，所以 −3 更小"
+      }
     },
     {
       "layout": "summary",
       "title": "方法总结",
-      "narration": "答案藏在数轴里：负三在负一的左边，所以负三更小。最后记住三句话：先找基准零，再看方向，最后定符号。",
+      "narration": "答案藏在数轴里：负三在负一的左边，所以负三更小。最后记住三句话：先找基准零，再看方向，最后定符号。正负数，你学会了吗？",
       "captions": ["−3 在 −1 的左边，所以 −3 更小。", "先找基准 0，再看方向，最后定符号。"],
-      "data": {"items": [{"num": "①", "title": "找基准", "sub": "0 在哪里？"}, {"num": "②", "title": "看方向", "sub": "相反还是相同？"}, {"num": "③", "title": "定符号", "sub": "正数还是负数？"}], "closing": "正负数，你学会了吗？"}
+      "data": {
+        "items": [
+          {"num": "①", "title": "找基准", "sub": "0 在哪里？"},
+          {"num": "②", "title": "看方向", "sub": "相反还是相同？"},
+          {"num": "③", "title": "定符号", "sub": "正数还是负数？"}
+        ],
+        "note": "先找基准 0，再看方向，最后定符号",
+        "closing": "正负数，你学会了吗？"
+      }
     }
   ]
 }
