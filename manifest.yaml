@@ -1,0 +1,13 @@
+name: courseware-video-maker
+display_name: 课件视频制作
+display_name_en: Courseware Video Maker
+version: 1.0.0
+author: 碧海蓝天
+description: 将课件、教案、教材内容、讲稿或课程主题转换为带AI配音和同步字幕的动画微课。
+description_en: Turn courseware, lesson notes, textbook topics or lecture material into short narrated animated micro-lessons.
+category: education
+tags:
+  - education
+  - courseware
+  - video
+  - ai-voiceover
