@@ -1,0 +1,28 @@
+{
+  "presets": {
+    "classroom-warm": {
+      "background": "#F7F5EF",
+      "ink": "#17324D",
+      "muted": "#607487",
+      "positive": "#E76F51",
+      "negative": "#2A9D8F",
+      "highlight": "#F4C95D",
+      "line": "#D9E1E6",
+      "card": "#FFFFFF",
+      "font_regular": "C:/Windows/Fonts/msyh.ttc",
+      "font_bold": "C:/Windows/Fonts/msyhbd.ttc"
+    },
+    "classroom-cool": {
+      "background": "#F4F7FB",
+      "ink": "#183153",
+      "muted": "#65758B",
+      "positive": "#D9584A",
+      "negative": "#238B8A",
+      "highlight": "#F2C14E",
+      "line": "#D7E0EA",
+      "card": "#FFFFFF",
+      "font_regular": "C:/Windows/Fonts/msyh.ttc",
+      "font_bold": "C:/Windows/Fonts/msyhbd.ttc"
+    }
+  }
+}
